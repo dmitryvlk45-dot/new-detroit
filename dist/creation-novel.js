@@ -19,6 +19,14 @@
   document.querySelector('#app').innerHTML=`<div class="creation-novel" data-creation-stage="${config.id}"><header class="creation-top"><div class="creation-brand"><strong>WICKED DETROIT</strong><span>// СОЗДАНИЕ ПЕРСОНАЖА</span></div><div class="creation-session"><button type="button" class="creation-library" id="page-library">Мои карточки</button><span id="creation-connection" role="status" title="${escape(user)}"></span><button type="button" id="portal-logout">Выйти</button></div></header><main class="creation-scene"><div class="creation-heading"><h1 tabindex="-1">${escape(config.title)}</h1><p>${escape(config.subtitle)}</p></div>${steps(step)}<aside class="creation-billy ${transition?'is-changing':''}" aria-label="Билли, охранник W1CK3D">${transition?`<img class="creation-billy-previous" src="${previousSprite}" alt="" width="1024" height="1536" aria-hidden="true">`:''}<img class="creation-billy-current" src="${config.sprite}" alt="Билли, охранник W1CK3D" width="1024" height="1536" fetchpriority="high"></aside><div class="creation-work">${work}</div>${dialogueMarkup(config)}<div class="creation-actions"></div><p id="portal-error" role="alert"></p></main></div>`;
   const scope=document.querySelector('.creation-novel'),actions=scope.querySelector('.wizard-actions');
   const grid=scope.querySelector('.kit-grid'),toolbar=scope.querySelector('.library-toolbar');scope.querySelector('.creation-equipment')?.classList.toggle('is-kits',!!grid);if(grid&&toolbar)grid.insertAdjacentElement('afterend',toolbar);
+  const equipment=scope.querySelector('.creation-equipment');
+  if(equipment&&(grid||equipment.querySelector('.shop-items'))){
+   const catalog=document.createElement('div'),order=document.createElement('div');catalog.className='creation-equipment-catalog';order.className='creation-equipment-order';
+   catalog.setAttribute('role','region');catalog.setAttribute('aria-label','Выбор стартового снаряжения');order.setAttribute('role','region');order.setAttribute('aria-label','Корзина и стартовые программы');
+   for(const selector of ['.shop-filters','.kit-grid','.shop-items']){const node=equipment.querySelector(selector);if(node)catalog.append(node);}
+   for(const selector of ['.shop-cart','.worm-panel']){const node=equipment.querySelector(selector);if(node)order.append(node);}
+   equipment.append(catalog,order);equipment.classList.add('has-catalog');
+  }
   if(actions){scope.querySelector('.creation-actions').append(actions);for(const submit of actions.querySelectorAll('[type="submit"]'))submit.setAttribute('form','wizard-form');}
   scope.querySelector('#equipment-next')?.replaceChildren(document.createTextNode('Войти в город'));
   const updateConnection=()=>{const el=scope.querySelector('#creation-connection'),online=navigator.onLine!==false;el.textContent=online?'Сеть доступна':'Нет подключения';el.classList.toggle('is-offline',!online);};

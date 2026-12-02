@@ -11,7 +11,7 @@
 .creation-novel #creation-connection.is-offline::before{background:#aaa1ac;box-shadow:none}
 .creation-novel .creation-session button{padding:5px 20px;min-height:34px;background:#201824;border-color:#604250;border-radius:3px;font-size:14px}
 .creation-novel .creation-library{font-size:13px!important}
-.creation-novel .creation-scene{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);grid-template-areas:"heading billy" "steps billy" "work billy" "dialogue billy" "error billy" "actions actions";gap:16px 24px;padding:30px 4.5% 22px;min-height:calc(100svh - 54px);max-width:2100px;margin:auto;align-content:start}
+.creation-novel .creation-scene{position:relative;display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);grid-template-areas:"heading billy" "steps billy" "work billy" "dialogue billy" "error billy" "actions actions";gap:16px 24px;padding:30px 4.5% 22px;min-height:calc(100svh - 54px);max-width:2100px;margin:auto;align-content:start}
 .creation-novel .creation-heading{grid-area:heading;min-width:0;position:relative;padding:0 0 6px 8px}
 .creation-novel .creation-heading::before{content:"";position:absolute;left:-24px;top:10px;width:18px;height:64px;background:var(--creation-red);transform:skew(-18deg)}
 .creation-novel .creation-heading h1{font-size:clamp(32px,3vw,54px);line-height:1.13;letter-spacing:-1px;margin:0 0 10px;font-weight:800}
@@ -85,7 +85,7 @@
 .creation-novel .creation-dialogue:hover{background:transparent;filter:brightness(1.07)}
 .creation-novel .creation-dialogue-frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .creation-novel .creation-dialogue-badge{display:none}
-.creation-novel .creation-dialogue-copy{margin:0;position:relative;display:block;min-height:4.8em}
+.creation-novel .creation-dialogue-copy{margin:0;position:relative;display:block;min-height:4.8em;font:inherit}
 .creation-novel .creation-actions{grid-area:actions;min-width:0}
 .creation-novel .wizard-actions{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:0;padding:0}
 .creation-novel .wizard-actions button{min-width:160px;padding:10px 24px;min-height:44px;font-size:17px;font-weight:700;border:1px solid #916076;border-radius:3px;background:#211626}
@@ -185,15 +185,13 @@
 .creation-novel .creation-equipment .shop-cart{padding:10px 12px}
 .creation-novel .creation-equipment .equipment-heading{margin-bottom:5px}
 .creation-novel .creation-equipment .cart-row{padding:6px 0}
+.creation-novel .creation-equipment-catalog,.creation-novel .creation-equipment-order{display:contents}
 @media(min-width:1181px){
- .creation-novel .creation-attributes h2,.creation-novel .creation-skills h2,.creation-novel .creation-equipment>h2{padding-right:245px;min-height:38px}
+ .creation-novel .creation-attributes h2,.creation-novel .creation-skills h2{padding-right:245px;min-height:38px}
  .creation-novel .creation-attributes #wizard-budget,.creation-novel .creation-skills #wizard-budget.skill-budget{position:absolute;right:20px;top:10px;margin:0;padding:7px 12px;border:1px solid #ad3658;max-width:235px;min-height:38px;font-size:12px}
  .creation-novel .creation-skills #wizard-budget .budget-detail{display:none}
  .creation-novel .creation-skills #wizard-budget .budget-number{flex-direction:row-reverse;gap:15px}
  .creation-novel .creation-skills #wizard-budget .budget-number strong{font-size:24px}
- .creation-novel .creation-equipment>.creation-shop-budget{position:absolute;right:20px;top:8px;max-width:440px;padding:8px 12px;gap:10px;margin:0;font-size:12px}
- .creation-novel .creation-equipment>.creation-shop-budget b{font-size:17px}
- .creation-novel .creation-equipment>h2{padding-right:440px}
 }
 @media(max-width:1180px){
  .creation-novel .creation-attributes .creation-stat h3{font-size:18px}
@@ -212,4 +210,87 @@
  .creation-novel .creation-skills .creation-rank button,.creation-novel .creation-skills .creation-rank select{min-height:44px}
  .creation-novel .creation-equipment .creation-kit-copy>p{font-size:12px}
  .creation-novel .creation-equipment [data-kit-view]{min-height:44px}
+}
+
+/* Desktop equipment owns its viewport; only its catalogue and order can scroll. */
+@media(min-width:1024px){
+ .creation-novel::before{background-position:center top,center bottom}
+ .creation-novel .creation-scene{--creation-billy-floor-gap:clamp(42px,7svh,90px);--creation-billy-headroom:72px}
+ .creation-novel .creation-billy{grid-area:auto;position:absolute;top:auto;right:4.5%;bottom:var(--creation-billy-floor-gap);width:calc((91% - 24px)/2.9);height:min(920px,calc(100% - var(--creation-billy-floor-gap) - var(--creation-billy-headroom)));min-height:0;max-height:none}
+ .creation-novel .creation-dialogue-copy{top:12px}
+ .creation-novel[data-creation-stage="equipment"]{height:100svh;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr)}
+ .creation-novel[data-creation-stage="equipment"] .creation-scene{width:100%;height:100%;min-height:0;grid-template-areas:"heading billy" "steps billy" "work billy" "dialogue billy" "error billy" "actions billy";grid-template-rows:auto 48px minmax(0,1fr) auto auto 44px;gap:10px 24px;padding:18px 4.5% 16px}
+ .creation-novel[data-creation-stage="equipment"] .creation-steps{margin:0}
+ .creation-novel[data-creation-stage="equipment"] .creation-work{min-height:0;overflow:auto}
+ .creation-novel[data-creation-stage="equipment"] .creation-dialogue{min-height:0}
+ .creation-novel .creation-equipment.has-catalog{height:100%;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(205px,.34fr);grid-template-rows:auto 36px minmax(0,1fr);grid-template-areas:"title budget" "toolbar toolbar" "catalog order";gap:10px 14px;padding:12px 14px}
+ .creation-novel .creation-equipment.has-catalog>h2{grid-area:title;min-height:0;margin:0;align-self:center;font-size:20px}
+ .creation-novel .creation-equipment.has-catalog>.creation-shop-budget{grid-area:budget;position:static;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:5px 8px;gap:8px;font-size:12px}
+ .creation-novel .creation-equipment.has-catalog>.creation-shop-budget>span{display:flex;flex-direction:column;gap:2px}
+ .creation-novel .creation-equipment.has-catalog>.creation-shop-budget b{font-size:15px}
+ .creation-novel .creation-equipment.has-catalog>.library-toolbar{grid-area:toolbar;margin:0}
+ .creation-novel .creation-equipment.has-catalog>.library-toolbar button{min-height:36px;font-size:14px;padding:5px 12px;width:auto}
+ .creation-novel .creation-equipment.has-catalog.is-kits #shop-custom{min-height:36px;font-size:14px;width:auto}
+ .creation-novel .creation-equipment-catalog{grid-area:catalog;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+ .creation-novel .creation-equipment-order{grid-area:order;min-height:0;display:block;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+ .creation-novel .creation-equipment-catalog>.kit-grid,.creation-novel .creation-equipment-catalog>.shop-items{flex:1;min-height:0;max-height:none;margin:0;overflow:auto;overscroll-behavior:contain;align-content:start;padding:0 6px 3px 0;scrollbar-gutter:stable}
+ .creation-novel .creation-equipment-catalog>.shop-filters{flex-shrink:0;margin:0 0 8px;gap:4px}
+ .creation-novel .creation-equipment-catalog>.shop-filters button{min-height:30px;font-size:12px;padding:4px 8px}
+ .creation-novel .creation-equipment .shop-cart{margin:0;padding:10px}
+ .creation-novel .creation-equipment .worm-panel{margin:10px 0 0;padding:10px}
+ .creation-novel .creation-equipment :is(.shop-cart,.worm-panel) h2{padding:0;margin:0;font-size:16px}
+ .creation-novel .creation-equipment .equipment-heading .eyebrow{display:none}
+ .creation-novel .creation-equipment .equipment-heading{gap:6px;flex-wrap:nowrap}
+ .creation-novel .creation-equipment .cart-item{min-width:100px;font-size:13px}
+ .creation-novel .creation-equipment .cart-empty{font-size:13px}
+ .creation-novel .creation-equipment .worm-grid{grid-template-columns:1fr}
+ .creation-novel .creation-equipment .worm-choice{padding:8px}
+ .creation-novel .creation-equipment .creation-kit-copy{padding:8px}
+ .creation-novel .creation-equipment .creation-kit{min-height:min-content}
+ .creation-novel .creation-equipment .creation-kit-art{flex-shrink:0}
+ .creation-novel .creation-equipment .creation-kit-copy h2{padding:0;margin:0 0 4px;min-height:2.6em;font-size:15px}
+ .creation-novel .creation-equipment .creation-kit-copy>p:not(.creation-kit-error){display:none}
+ .creation-novel .creation-equipment .creation-kit-price{padding-top:5px;margin-bottom:4px;gap:2px}
+ .creation-novel .creation-equipment .creation-kit-price strong{font-size:16px}
+ .creation-novel .creation-equipment .creation-kit-copy>button{margin-top:4px;min-height:32px;font-size:12px;padding:5px}
+ .creation-novel .creation-equipment .creation-kit-contents{font-size:12px;margin-bottom:4px}
+ .creation-novel .creation-equipment [data-kit-view]{padding:4px 0;min-height:28px}
+ .creation-novel .creation-equipment .shop-product{display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-areas:"icon title" "top top" "params params" "status status" "actions actions";gap:5px 8px;padding:10px;align-content:start}
+ .creation-novel .creation-equipment .shop-product>.catalog-item-icon{grid-area:icon;width:44px;height:44px;margin:0}
+ .creation-novel .creation-equipment .shop-product h3{grid-area:title;align-self:center;margin:0;font-size:15px;line-height:1.3}
+ .creation-novel .creation-equipment .product-top{grid-area:top;align-items:center;font-size:12px}
+ .creation-novel .creation-equipment .product-price{font-size:17px}
+ .creation-novel .creation-equipment .product-params{grid-area:params;margin:0;font-size:12px}
+ .creation-novel .creation-equipment .product-description{display:none}
+ .creation-novel .creation-equipment .product-status{grid-area:status;margin:0;padding:0;min-height:0;font-size:12px}
+ .creation-novel .creation-equipment .product-actions{grid-area:actions;display:flex;gap:6px;flex-wrap:nowrap;margin:0;padding:0;border:0}
+ .creation-novel .creation-equipment .product-actions button{flex:1;min-width:0;width:auto;min-height:32px;margin:0;padding:5px 4px;font-size:12px;line-height:1.3}
+}
+@media(min-width:1024px) and (max-width:1599px){
+ .creation-novel .creation-equipment-catalog>.kit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .creation-novel .creation-equipment.has-catalog{grid-template-columns:minmax(0,1fr) 230px}
+ .creation-novel .creation-equipment.has-catalog>h2{font-size:17px}
+}
+@media(min-width:1024px) and (max-width:1180px){
+ .creation-novel .creation-equipment-catalog>.shop-items{grid-template-columns:1fr}
+}
+@media(min-width:1024px) and (max-height:850px){
+ .creation-novel[data-creation-stage="equipment"] .creation-top{min-height:44px;padding-top:4px;padding-bottom:4px}
+ .creation-novel[data-creation-stage="equipment"] .creation-brand strong{font-size:18px}
+ .creation-novel[data-creation-stage="equipment"] .creation-brand>span{font-size:12px}
+ .creation-novel[data-creation-stage="equipment"] .creation-scene{grid-template-rows:auto 40px minmax(0,1fr) 132px auto 40px;gap:7px 24px;padding-top:12px;padding-bottom:10px}
+ .creation-novel[data-creation-stage="equipment"] .creation-heading h1{font-size:34px;margin-bottom:6px}
+ .creation-novel[data-creation-stage="equipment"] .creation-heading p{font-size:14px}
+ .creation-novel[data-creation-stage="equipment"] .creation-heading::before{height:48px;top:3px}
+ .creation-novel[data-creation-stage="equipment"] .creation-step{min-height:40px;padding-top:0;padding-bottom:0;font-size:12px}
+ .creation-novel[data-creation-stage="equipment"] .creation-dialogue{aspect-ratio:auto;display:flex;align-items:center;padding:12px 40px 12px 220px;background:#170d1be8;border:1px solid #b42b52;border-radius:8px;font-size:14px;line-height:1.45}
+ .creation-novel[data-creation-stage="equipment"] .creation-dialogue-frame{display:none}
+ .creation-novel[data-creation-stage="equipment"] .creation-dialogue-badge{display:block;position:absolute;left:8px;top:18px;width:200px;height:auto}
+ .creation-novel[data-creation-stage="equipment"] .creation-dialogue-copy{top:0;min-height:0}
+ .creation-novel[data-creation-stage="equipment"] .creation-dialogue-reveal{right:0;bottom:0;width:40px;min-height:40px}
+ .creation-novel[data-creation-stage="equipment"] .creation-dialogue-reveal::after{content:"";position:absolute;left:14px;top:12px;width:10px;height:10px;border-right:2px solid #ff5579;border-bottom:2px solid #ff5579;transform:rotate(45deg)}
+ .creation-novel[data-creation-stage="equipment"] .wizard-actions button{min-height:40px;padding:7px 18px;font-size:15px}
+ .creation-novel .creation-equipment.has-catalog{grid-template-rows:auto 32px minmax(0,1fr);padding:8px 10px;gap:6px 10px}
+ .creation-novel .creation-equipment.has-catalog>.library-toolbar button,.creation-novel .creation-equipment.has-catalog.is-kits #shop-custom{min-height:32px;padding:3px 10px;font-size:13px}
+ .creation-novel .creation-equipment.has-catalog>h2{font-size:16px}
 }
