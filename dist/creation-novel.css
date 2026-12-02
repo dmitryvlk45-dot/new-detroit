@@ -11,7 +11,7 @@
 .creation-novel #creation-connection.is-offline::before{background:#aaa1ac;box-shadow:none}
 .creation-novel .creation-session button{padding:5px 20px;min-height:34px;background:#201824;border-color:#604250;border-radius:3px;font-size:14px}
 .creation-novel .creation-library{font-size:13px!important}
-.creation-novel .creation-scene{position:relative;display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);grid-template-areas:"heading billy" "steps billy" "work billy" "dialogue billy" "error billy" "actions actions";gap:16px 24px;padding:30px 4.5% 22px;min-height:calc(100svh - 54px);max-width:2100px;margin:auto;align-content:start}
+.creation-novel .creation-scene{position:relative;display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);grid-template-areas:"heading billy" "steps billy" "work billy" "dialogue billy" "error billy" "actions billy";gap:16px 24px;padding:30px 4.5% 22px;min-height:calc(100svh - 54px);max-width:2100px;margin:auto;align-content:start}
 .creation-novel .creation-heading{grid-area:heading;min-width:0;position:relative;padding:0 0 6px 8px}
 .creation-novel .creation-heading::before{content:"";position:absolute;left:-24px;top:10px;width:18px;height:64px;background:var(--creation-red);transform:skew(-18deg)}
 .creation-novel .creation-heading h1{font-size:clamp(32px,3vw,54px);line-height:1.13;letter-spacing:-1px;margin:0 0 10px;font-weight:800}
@@ -215,9 +215,9 @@
 /* Desktop equipment owns its viewport; only its catalogue and order can scroll. */
 @media(min-width:1024px){
  .creation-novel::before{background-position:center top,center bottom}
- .creation-novel .creation-scene{--creation-billy-floor-gap:clamp(42px,7svh,90px);--creation-billy-headroom:72px}
- .creation-novel .creation-billy{grid-area:auto;position:absolute;top:auto;right:4.5%;bottom:var(--creation-billy-floor-gap);width:calc((91% - 24px)/2.9);height:min(920px,calc(100% - var(--creation-billy-floor-gap) - var(--creation-billy-headroom)));min-height:0;max-height:none}
- .creation-novel .creation-dialogue-copy{top:12px}
+ .creation-novel .creation-scene{--creation-billy-floor-gap:clamp(42px,7svh,90px);--creation-billy-headroom:48px}
+ .creation-novel .creation-billy{grid-area:auto;position:absolute;top:auto;right:4.5%;bottom:var(--creation-billy-floor-gap);width:calc((91% - 24px)/2.9);height:min(980px,calc(100% - var(--creation-billy-floor-gap) - var(--creation-billy-headroom)));min-height:0;max-height:none}
+ .creation-novel .creation-dialogue-copy{top:clamp(12px,1vw,22px)}
  .creation-novel[data-creation-stage="equipment"]{height:100svh;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr)}
  .creation-novel[data-creation-stage="equipment"] .creation-scene{width:100%;height:100%;min-height:0;grid-template-areas:"heading billy" "steps billy" "work billy" "dialogue billy" "error billy" "actions billy";grid-template-rows:auto 48px minmax(0,1fr) auto auto 44px;gap:10px 24px;padding:18px 4.5% 16px}
  .creation-novel[data-creation-stage="equipment"] .creation-steps{margin:0}
