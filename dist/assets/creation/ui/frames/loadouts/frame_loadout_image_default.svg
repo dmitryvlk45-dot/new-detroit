@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 480 270" fill="none">
+ <defs>
+  <linearGradient id="stroke" x1="0" y1="0" x2="480" y2="270" gradientUnits="userSpaceOnUse"><stop stop-color="#ff2a51"/><stop offset=".40" stop-color="#a72a49"/><stop offset=".78" stop-color="#a72a49"/><stop offset="1" stop-color="#ff2a51"/></linearGradient>
+  <filter id="blur" x="-25%" y="-35%" width="150%" height="170%"><feGaussianBlur stdDeviation="3.4"/></filter>
+ </defs>
+ <path d="M16 3H454L477 26V246L459 267H22L3 249V18Z" stroke="#ff2a51" stroke-width="6" opacity="0.14" filter="url(#blur)"/>
+ <path d="M16 3H454L477 26V246L459 267H22L3 249V18Z" stroke="url(#stroke)" stroke-width="2.0"/>
+ <path d="M21 13H145L156 23H433M459 27V72M467 239L451 254H365M13 227V246L27 258H75" stroke="#ff2a51" stroke-width="1.3" opacity=".8"/>
+ <path d="M33 8H124L114 15H27ZM413 258H449L458 249H418Z" fill="#ff2a51" fill-opacity=".50"/>
+ <path d="M24 28L46 8M433 4L476 46M6 235L35 264" stroke="#ff2a51" stroke-width="1.6" opacity=".72"/>
+ <path d="M392 12L408 12M414 12L432 12M439 12L451 12M29 253H41M47 253H57" stroke="#ff2a51" stroke-width="2.4" opacity=".63"/>
+ 
+ </svg>

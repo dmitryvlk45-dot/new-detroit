@@ -36,7 +36,7 @@ window.ND_ROUTER=(()=>{
    await save();
    if(dirty||saving)throw Error('Переход отложен: дождись синхронизации карточки. При ошибке нажми на статус сохранения. Черновик остаётся в браузере.');
   }
-  const dialog=document.querySelector('#dialog');if(dialog?.open&&dialog.querySelector('form'))throw Error('Сначала сохрани изменения в открытом окне или закрой его. Введённые данные сохранены в форме.');if(document.querySelector('.crop-dialog[open]'))throw Error('Сначала заверши или отмени кадрирование.');if(dialog?.open)closeModal();
+  const dialog=document.querySelector('#dialog');if(dialog?.open&&dialog.querySelector('form'))throw Error('Сначала сохрани изменения в открытом окне или закрой его. Введённые данные сохранены в форме.');if(document.querySelector('.crop-dialog[open]'))throw Error('Сначала заверши или отмени кадрирование.');if(dialog?.open)closeModal();if(portalView==='wizard')window.ND_CREATION?.dispose();
  }
  async function ensureProfile(){
   const user=C.user();if(!user){profile='';portalMaster=false;return;}

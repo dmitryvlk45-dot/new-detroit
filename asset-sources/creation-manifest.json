@@ -1,0 +1,555 @@
+{
+  "version": 2,
+  "optimization": "Lossless WebP; every decoded alpha value and every visible RGB pixel verified against the source artwork. Reviewed local neck retouches are recorded separately.",
+  "notes": [
+    "Speaker name is baked into the dialogue artwork and is not duplicated as visible HTML.",
+    "Kit contents and prices come from ND_SHOP, not the illustrations.",
+    "The three 9-in-gear neck tattoos were removed in publication masters; the exact face, hair, pose, clothing, all pixels outside the neck region and the original alpha were retained."
+  ],
+  "assets": [
+    {
+      "source": "asset-sources/creation-originals/club.png",
+      "output": "dist/assets/creation/club.webp",
+      "purpose": "scene background",
+      "sourceBytes": 2630598,
+      "outputBytes": 1972480,
+      "sourceSha256": "2d3a4d22e294b922f524f8812b2528bfdda2fdf4c6e0406ab5c8ad5a8c110b8b",
+      "outputSha256": "4f5a7299c9e3d30e778066c58552dbda391315c5b97ee0fde9badd99702656fa",
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "format": "webp",
+      "lossless": true,
+      "decodedVerification": {
+        "changedAlphaPixels": 0,
+        "changedVisiblePixels": 0
+      },
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/dialogue.png",
+      "output": "dist/assets/creation/dialogue.webp",
+      "purpose": "dialogue frame with baked speaker name",
+      "sourceBytes": 1363552,
+      "outputBytes": 883426,
+      "sourceSha256": "e8e4597b19420ccf795fb66032b45c71391ffa95ea46d046dc4d901424829ef7",
+      "outputSha256": "f37cd4cca97da281e232afb4ceadd97af51ab30d9d4d344104fe518007a517a7",
+      "width": 2172,
+      "height": 724,
+      "alpha": true,
+      "format": "webp",
+      "lossless": true,
+      "decodedVerification": {
+        "changedAlphaPixels": 0,
+        "changedVisiblePixels": 0
+      },
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/billy-identity.png",
+      "output": "dist/assets/creation/billy-identity.webp",
+      "purpose": "identity / open palm",
+      "sourceBytes": 2033661,
+      "outputBytes": 898168,
+      "sourceSha256": "6a348e22bc574ae5b71cc900958ef97dab83c76d4497d36b365d00515f93e09c",
+      "outputSha256": "b97f1e913010b46a20d0bcd0bd933ed7800996884d2abf0434451143d00986f9",
+      "width": 1024,
+      "height": 1536,
+      "alpha": true,
+      "format": "webp",
+      "lossless": true,
+      "decodedVerification": {
+        "changedAlphaPixels": 0,
+        "changedVisiblePixels": 0
+      },
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/billy-attributes.png",
+      "output": "dist/assets/creation/billy-attributes.webp",
+      "purpose": "attributes / hand on chin",
+      "sourceBytes": 1862438,
+      "outputBytes": 804862,
+      "sourceSha256": "36df09ec90f159d9a979f8cff37b6e106580adb000f8e6f3acb1fae49a192677",
+      "outputSha256": "5d8dd15613b896a728245fe944a3739e42e8c8a20f6bc559064c5d5fe2906dbd",
+      "width": 1024,
+      "height": 1536,
+      "alpha": true,
+      "format": "webp",
+      "lossless": true,
+      "artwork": "asset-sources/creation-retouched/billy-attributes.png",
+      "artworkSha256": "6d7eeabf37ec8d98c6c0af3c2e2c5d3d58fe93cd5f5f3fadb7c64f557a9a96dc",
+      "retouchReview": "asset-sources/creation-retouched/retouch-review.json",
+      "decodedVerification": {
+        "changedAlphaPixels": 0,
+        "changedVisiblePixels": 0
+      },
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/billy-skills.png",
+      "output": "dist/assets/creation/billy-skills.webp",
+      "purpose": "skills / tablet and stylus",
+      "sourceBytes": 1955928,
+      "outputBytes": 848570,
+      "sourceSha256": "55bbfd450d8a20d1baa9168f707b44d1dd4608dc5b3ba18564d589c919df7312",
+      "outputSha256": "fcdd52ee8d028741cd2711838bccf127658007c13fc597f08156524d59db9553",
+      "width": 1024,
+      "height": 1536,
+      "alpha": true,
+      "format": "webp",
+      "lossless": true,
+      "artwork": "asset-sources/creation-retouched/billy-skills.png",
+      "artworkSha256": "2ed72b4185159ba394008910c3fe2050121e093a672059b3671879a87e2c1507",
+      "retouchReview": "asset-sources/creation-retouched/retouch-review.json",
+      "decodedVerification": {
+        "changedAlphaPixels": 0,
+        "changedVisiblePixels": 0
+      },
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/billy-equipment.png",
+      "output": "dist/assets/creation/billy-equipment.webp",
+      "purpose": "equipment / thumbs up",
+      "sourceBytes": 2070321,
+      "outputBytes": 946762,
+      "sourceSha256": "70c82e110f381f4001cd2df398e0eb8c4345a287c286566fc6cd9491d6e845b2",
+      "outputSha256": "3160a7692a4d5e12c0a8b88c88e397735ef6915c27c10a7d70349f2477e1baa0",
+      "width": 1024,
+      "height": 1536,
+      "alpha": true,
+      "format": "webp",
+      "lossless": true,
+      "artwork": "asset-sources/creation-retouched/billy-equipment.png",
+      "artworkSha256": "5a050e5a3b4d5df772c20c431d7f786d1e01983bd66526d345f331ca0a3b1da7",
+      "retouchReview": "asset-sources/creation-retouched/retouch-review.json",
+      "decodedVerification": {
+        "changedAlphaPixels": 0,
+        "changedVisiblePixels": 0
+      },
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/shooter.png",
+      "output": "dist/assets/creation/shooter.webp",
+      "purpose": "shooter illustration",
+      "sourceBytes": 2464643,
+      "outputBytes": 1863958,
+      "sourceSha256": "7fea99da5406a825f48d9d168dd0bf0c3448bb5241cb9811e937c997ef43418f",
+      "outputSha256": "1cad4766cf6c4d9e8a0a3f4beea5820746ad9872d9f2b2bad8fa101e42f89e74",
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "format": "webp",
+      "lossless": true,
+      "decodedVerification": {
+        "changedAlphaPixels": 0,
+        "changedVisiblePixels": 0
+      },
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/samurai.png",
+      "output": "dist/assets/creation/samurai.webp",
+      "purpose": "samurai illustration",
+      "sourceBytes": 2511780,
+      "outputBytes": 1920316,
+      "sourceSha256": "be54b4895f1dfd615fd2020e044262171c8caa2d054acb13aa2730ba77d4960e",
+      "outputSha256": "9d5997991c13cced721b8ababb5c948bb628bc6dea9e89ac3502c52fd3bf76c7",
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "format": "webp",
+      "lossless": true,
+      "decodedVerification": {
+        "changedAlphaPixels": 0,
+        "changedVisiblePixels": 0
+      },
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/shadow.png",
+      "output": "dist/assets/creation/shadow.webp",
+      "purpose": "shadow illustration",
+      "sourceBytes": 2422096,
+      "outputBytes": 1788722,
+      "sourceSha256": "3562cfc27ef122b1cb9ddd0170ff395a3150ed56db0696bb1793181b45ce1b45",
+      "outputSha256": "6508291715303abfd4b2995014b0ca1037814ed69d5d5247fce38026750a5e69",
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "format": "webp",
+      "lossless": true,
+      "decodedVerification": {
+        "changedAlphaPixels": 0,
+        "changedVisiblePixels": 0
+      },
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/netrunner.png",
+      "output": "dist/assets/creation/netrunner.webp",
+      "purpose": "netrunner illustration",
+      "sourceBytes": 2409107,
+      "outputBytes": 1853838,
+      "sourceSha256": "cee70cbf30a1b5df82796d2384a29450a3ac865ff1051b35a2d2b1d08146aa9a",
+      "outputSha256": "266da10107e503ee4993e4c0439b136f319497e8020922f9c71982fc1114dcd7",
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "format": "webp",
+      "lossless": true,
+      "decodedVerification": {
+        "changedAlphaPixels": 0,
+        "changedVisiblePixels": 0
+      },
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/button_disabled.svg",
+      "output": "dist/assets/creation/ui/controls/button_disabled.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1657,
+      "outputBytes": 1657,
+      "sourceSha256": "ca6ae3423b74b46586d5b5792f56c337d45f9c99182790e78d4e075dca5c8481",
+      "outputSha256": "ca6ae3423b74b46586d5b5792f56c337d45f9c99182790e78d4e075dca5c8481",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/button_hover.svg",
+      "output": "dist/assets/creation/ui/controls/button_hover.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1809,
+      "outputBytes": 1809,
+      "sourceSha256": "2f10bd42f3f01ff819ed3a6fe7bd4f92aa3443a9b70322cc4c5e64a52069c15e",
+      "outputSha256": "2f10bd42f3f01ff819ed3a6fe7bd4f92aa3443a9b70322cc4c5e64a52069c15e",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/button_pressed.svg",
+      "output": "dist/assets/creation/ui/controls/button_pressed.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1737,
+      "outputBytes": 1737,
+      "sourceSha256": "c5f001a99ba7cfd069dc9a56b6811a386a2ca43d49fbf19be32c662fa9317cf8",
+      "outputSha256": "c5f001a99ba7cfd069dc9a56b6811a386a2ca43d49fbf19be32c662fa9317cf8",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/button_primary.svg",
+      "output": "dist/assets/creation/ui/controls/button_primary.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1657,
+      "outputBytes": 1657,
+      "sourceSha256": "47e1adfdb03bffa117880eb30c482cb6f5a392eda6e71b4b6ec1c6519d459d8f",
+      "outputSha256": "47e1adfdb03bffa117880eb30c482cb6f5a392eda6e71b4b6ec1c6519d459d8f",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/button_secondary.svg",
+      "output": "dist/assets/creation/ui/controls/button_secondary.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1656,
+      "outputBytes": 1656,
+      "sourceSha256": "822af561af873654e32ed77a2d01ddad0c2a1bcdb0400dd95d71f18a10e80fb3",
+      "outputSha256": "822af561af873654e32ed77a2d01ddad0c2a1bcdb0400dd95d71f18a10e80fb3",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/icon_back.svg",
+      "output": "dist/assets/creation/ui/controls/icon_back.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1648,
+      "outputBytes": 1648,
+      "sourceSha256": "f2b08dd03960eaf4e84395b1d76186009faf738774b05a4cb542142e76c5371d",
+      "outputSha256": "f2b08dd03960eaf4e84395b1d76186009faf738774b05a4cb542142e76c5371d",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/icon_close.svg",
+      "output": "dist/assets/creation/ui/controls/icon_close.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1619,
+      "outputBytes": 1619,
+      "sourceSha256": "9bc18b902b8fa856d72e54ca5bee3f330fe235708d2c58be971e163cc5b15c5d",
+      "outputSha256": "9bc18b902b8fa856d72e54ca5bee3f330fe235708d2c58be971e163cc5b15c5d",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/icon_next.svg",
+      "output": "dist/assets/creation/ui/controls/icon_next.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1646,
+      "outputBytes": 1646,
+      "sourceSha256": "22cd739e98c49d51a45eb1b5cfd382898027477de2193271c697349f3163324a",
+      "outputSha256": "22cd739e98c49d51a45eb1b5cfd382898027477de2193271c697349f3163324a",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/input_error.svg",
+      "output": "dist/assets/creation/ui/controls/input_error.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1598,
+      "outputBytes": 1598,
+      "sourceSha256": "d82aedc1aa9072ec64af1c092ad7959d4911ebb00207e7ca8112a97834fdeb24",
+      "outputSha256": "d82aedc1aa9072ec64af1c092ad7959d4911ebb00207e7ca8112a97834fdeb24",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/input_focus.svg",
+      "output": "dist/assets/creation/ui/controls/input_focus.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1598,
+      "outputBytes": 1598,
+      "sourceSha256": "cd12f3ae795d352db1bee8054554de7243664e51165c439a8391e3ede34523e7",
+      "outputSha256": "cd12f3ae795d352db1bee8054554de7243664e51165c439a8391e3ede34523e7",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/input_normal.svg",
+      "output": "dist/assets/creation/ui/controls/input_normal.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1543,
+      "outputBytes": 1543,
+      "sourceSha256": "67e58d691939728108e2bd3480db4e15bd00e80ce40abbb5394255d5547fc462",
+      "outputSha256": "67e58d691939728108e2bd3480db4e15bd00e80ce40abbb5394255d5547fc462",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/photo_placeholder.svg",
+      "output": "dist/assets/creation/ui/controls/photo_placeholder.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1664,
+      "outputBytes": 1664,
+      "sourceSha256": "225804df8eae99fea3dd1741e2e699e3db1bf3f5028eb4ac9a9f8f4381b4ceda",
+      "outputSha256": "225804df8eae99fea3dd1741e2e699e3db1bf3f5028eb4ac9a9f8f4381b4ceda",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/step_active.svg",
+      "output": "dist/assets/creation/ui/controls/step_active.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1646,
+      "outputBytes": 1646,
+      "sourceSha256": "dfba66795ee95365f2fe1bb6d2f5516c6548250012b7d19958afee4c30009231",
+      "outputSha256": "dfba66795ee95365f2fe1bb6d2f5516c6548250012b7d19958afee4c30009231",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/step_done.svg",
+      "output": "dist/assets/creation/ui/controls/step_done.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1770,
+      "outputBytes": 1770,
+      "sourceSha256": "0945c6a65405ab18cc84154f4e1a58c2aecc14e0f44b81d737d2028ece422f0f",
+      "outputSha256": "0945c6a65405ab18cc84154f4e1a58c2aecc14e0f44b81d737d2028ece422f0f",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/step_idle.svg",
+      "output": "dist/assets/creation/ui/controls/step_idle.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1645,
+      "outputBytes": 1645,
+      "sourceSha256": "aad41166cc9cf4c3f344378c164118f69373634487d731cd07b105dc284490e0",
+      "outputSha256": "aad41166cc9cf4c3f344378c164118f69373634487d731cd07b105dc284490e0",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/tab_active.svg",
+      "output": "dist/assets/creation/ui/controls/tab_active.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1633,
+      "outputBytes": 1633,
+      "sourceSha256": "88dde11d3611db47411b43381506b3fbe9ef86a8f0c3d07fa6fd524eb39f4f97",
+      "outputSha256": "88dde11d3611db47411b43381506b3fbe9ef86a8f0c3d07fa6fd524eb39f4f97",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/tab_idle.svg",
+      "output": "dist/assets/creation/ui/controls/tab_idle.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1632,
+      "outputBytes": 1632,
+      "sourceSha256": "b1e337429dc4dd3ffb145922df3ba5f5817e7f8a108805bd830b5431f03d999d",
+      "outputSha256": "b1e337429dc4dd3ffb145922df3ba5f5817e7f8a108805bd830b5431f03d999d",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/value_stepper.svg",
+      "output": "dist/assets/creation/ui/controls/value_stepper.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1744,
+      "outputBytes": 1744,
+      "sourceSha256": "4509f53b85887e36efdd5b6d5a61ee3f7c18e9600906e7cd2812fde1fd9c99ac",
+      "outputSha256": "4509f53b85887e36efdd5b6d5a61ee3f7c18e9600906e7cd2812fde1fd9c99ac",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_budget.svg",
+      "output": "dist/assets/creation/ui/frames/frame_budget.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 2655,
+      "outputBytes": 2655,
+      "sourceSha256": "560015cffc942046d7fc5997e847e1f3c910bdf6533dd90d6c71bbb4de0a0502",
+      "outputSha256": "560015cffc942046d7fc5997e847e1f3c910bdf6533dd90d6c71bbb4de0a0502",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_characteristic_card.svg",
+      "output": "dist/assets/creation/ui/frames/frame_characteristic_card.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 2691,
+      "outputBytes": 2691,
+      "sourceSha256": "fe085fccebd799b373a676547ed0c666ae537f39bd717b77ea12393f07dcab6b",
+      "outputSha256": "fe085fccebd799b373a676547ed0c666ae537f39bd717b77ea12393f07dcab6b",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_equipment_card.svg",
+      "output": "dist/assets/creation/ui/frames/frame_equipment_card.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 2642,
+      "outputBytes": 2642,
+      "sourceSha256": "e11ac3cc671314f26c42dba65746f7838fc9cada27b9008f009f34b25c7d33d5",
+      "outputSha256": "e11ac3cc671314f26c42dba65746f7838fc9cada27b9008f009f34b25c7d33d5",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_equipment_selected.svg",
+      "output": "dist/assets/creation/ui/frames/frame_equipment_selected.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 2716,
+      "outputBytes": 2716,
+      "sourceSha256": "8d53e9b318c3b64d4a026a04885ffdc9405a13d3dd39cd9aa0a8168969ef90ff",
+      "outputSha256": "8d53e9b318c3b64d4a026a04885ffdc9405a13d3dd39cd9aa0a8168969ef90ff",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_form_compact.svg",
+      "output": "dist/assets/creation/ui/frames/frame_form_compact.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 2589,
+      "outputBytes": 2589,
+      "sourceSha256": "f7c112a19596b92d4cbd7659747d5c3e26fdd262f75c0195655d56d077909f79",
+      "outputSha256": "f7c112a19596b92d4cbd7659747d5c3e26fdd262f75c0195655d56d077909f79",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_form_wide.svg",
+      "output": "dist/assets/creation/ui/frames/frame_form_wide.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 2694,
+      "outputBytes": 2694,
+      "sourceSha256": "a9f704336d951d86d1f468a14436e2b02f9a349b7f733becd98e5f33f367ba19",
+      "outputSha256": "a9f704336d951d86d1f468a14436e2b02f9a349b7f733becd98e5f33f367ba19",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_information.svg",
+      "output": "dist/assets/creation/ui/frames/frame_information.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 3003,
+      "outputBytes": 3003,
+      "sourceSha256": "35de78eac42b728fa2b54724c210a242fb777475fc44a404b9248ce64c76ed1a",
+      "outputSha256": "35de78eac42b728fa2b54724c210a242fb777475fc44a404b9248ce64c76ed1a",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_skill_row.svg",
+      "output": "dist/assets/creation/ui/frames/frame_skill_row.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 2705,
+      "outputBytes": 2705,
+      "sourceSha256": "8b7d2aaab463308f719224df45401135eccf877e03e54490af243dd8e3e00154",
+      "outputSha256": "8b7d2aaab463308f719224df45401135eccf877e03e54490af243dd8e3e00154",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_loadout_card_default.svg",
+      "output": "dist/assets/creation/ui/frames/loadouts/frame_loadout_card_default.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1308,
+      "outputBytes": 1308,
+      "sourceSha256": "36c3a3805118dfba60009097c0bf86cba39849dac8c6eb6417d25f0f31e7d519",
+      "outputSha256": "36c3a3805118dfba60009097c0bf86cba39849dac8c6eb6417d25f0f31e7d519",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_loadout_card_disabled.svg",
+      "output": "dist/assets/creation/ui/frames/loadouts/frame_loadout_card_disabled.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1308,
+      "outputBytes": 1308,
+      "sourceSha256": "a0bdf7912753d306e600a91f06ff990c6780a31efbd66583e9ac9d1910ba22ef",
+      "outputSha256": "a0bdf7912753d306e600a91f06ff990c6780a31efbd66583e9ac9d1910ba22ef",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_loadout_card_hover.svg",
+      "output": "dist/assets/creation/ui/frames/loadouts/frame_loadout_card_hover.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1308,
+      "outputBytes": 1308,
+      "sourceSha256": "d8cc35c27ab5e81d161f6e3d6b201125180f9ed77235624c4089e75cd92ff72a",
+      "outputSha256": "d8cc35c27ab5e81d161f6e3d6b201125180f9ed77235624c4089e75cd92ff72a",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_loadout_card_selected.svg",
+      "output": "dist/assets/creation/ui/frames/loadouts/frame_loadout_card_selected.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1379,
+      "outputBytes": 1379,
+      "sourceSha256": "e2d88d09b4c2027f8fe5c829a4c6f584bc56502306f8bab5ffd1731fa0616692",
+      "outputSha256": "e2d88d09b4c2027f8fe5c829a4c6f584bc56502306f8bab5ffd1731fa0616692",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_loadout_image_default.svg",
+      "output": "dist/assets/creation/ui/frames/loadouts/frame_loadout_image_default.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1173,
+      "outputBytes": 1173,
+      "sourceSha256": "9d9e25333d089a243ec06348a99b52d51ca01b2a539af6d0a34102b82d0f320a",
+      "outputSha256": "9d9e25333d089a243ec06348a99b52d51ca01b2a539af6d0a34102b82d0f320a",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_loadout_image_disabled.svg",
+      "output": "dist/assets/creation/ui/frames/loadouts/frame_loadout_image_disabled.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1173,
+      "outputBytes": 1173,
+      "sourceSha256": "8767a625e8957b129e19948e14dbad9428fb7745de225e37063261f9c03d7e50",
+      "outputSha256": "8767a625e8957b129e19948e14dbad9428fb7745de225e37063261f9c03d7e50",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_loadout_image_hover.svg",
+      "output": "dist/assets/creation/ui/frames/loadouts/frame_loadout_image_hover.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1173,
+      "outputBytes": 1173,
+      "sourceSha256": "ae0d908eb3bef8c7a641c5ee0930d2965cf895e9f63ca1c91096f12c451220ed",
+      "outputSha256": "ae0d908eb3bef8c7a641c5ee0930d2965cf895e9f63ca1c91096f12c451220ed",
+      "sourceAvailableInRepository": false
+    },
+    {
+      "source": "asset-sources/creation-originals/frame_loadout_image_selected.svg",
+      "output": "dist/assets/creation/ui/frames/loadouts/frame_loadout_image_selected.svg",
+      "purpose": "UI decoration",
+      "sourceBytes": 1288,
+      "outputBytes": 1288,
+      "sourceSha256": "548fd8f9ce96844370beb7846d5ec2252ed910cb226f8c06f4e2fc1dc0b857eb",
+      "outputSha256": "548fd8f9ce96844370beb7846d5ec2252ed910cb226f8c06f4e2fc1dc0b857eb",
+      "sourceAvailableInRepository": false
+    }
+  ],
+  "stage3Size": {
+    "beforeBytes": 21177071,
+    "afterBytes": 13842809
+  },
+  "sourceNotice": "Original artwork is retained locally. Local filesystem paths are intentionally excluded from this publication manifest."
+}

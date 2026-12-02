@@ -1,4 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+
+
 const source=fs.readFileSync('dist/router.js','utf8'),pause=()=>new Promise(r=>setImmediate(r));
 async function fixture({path='/',user={id:'dm'},master=true}={}){
  const listeners={},entries=[{url:'https://example.test/new-detroit/#'+path,state:null}];let cursor=0,title='';const dialog={open:false,hasForm:false,querySelector(){return this.hasForm?{}:null;}};
@@ -25,3 +27,4 @@ test('rapid master navigation is serialized and latest requested page wins',asyn
 
 test("master root opens terminal immediately and all characters route stays protected",async()=>{const dm=await fixture();assert.equal(dm.ctx.portalView,"master");assert.equal(dm.location.hash,"#/master");await dm.router.navigate("/master/characters");assert.equal(dm.ctx.portalView,"master-characters");const player=await fixture({path:"/master/characters",master:false});assert.equal(player.ctx.portalView,"library");});
 
+test('creation links enforce prerequisites and dispose visual effects only on successful leave',async()=>{const f=await fixture({path:'/create/identity'});let disposed=0;f.ctx.window.ND_CREATION={dispose(){disposed++;}};f.ctx.E.derive=()=>({validAttributes:false});await f.router.navigate('/create/equipment');assert.equal(f.ctx.wizardStep,1);assert.equal(f.location.hash,'#/create/attributes');f.ctx.E.derive=()=>({validAttributes:true});f.ctx.E.validateCreation=()=>{throw Error('skills incomplete');};await f.router.navigate('/create/equipment');assert.equal(f.ctx.wizardStep,2);assert.equal(f.location.hash,'#/create/skills');const count=disposed;f.dialog.open=true;f.dialog.hasForm=true;await f.router.navigate('/characters');assert.equal(disposed,count);assert.equal(f.ctx.portalView,'wizard');});
