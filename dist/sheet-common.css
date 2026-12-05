@@ -1,4 +1,6 @@
 /* Shared surfaces and legacy-named icon/accessibility utilities; never dossier HUD frames. */
+.character-sheet{min-width:0;color-scheme:dark;color-scheme:only dark;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.character-sheet .sheet-main{min-width:0;max-width:100%}
 .dossier-ui-icon{width:24px;height:24px;flex-shrink:0;display:block}
 .character-sheet .top-actions button{display:flex;align-items:center;justify-content:center;gap:8px}
 .character-sheet .top-actions .dossier-ui-icon{width:17px;height:17px}
@@ -13,3 +15,11 @@
 @media(max-width:650px){.character-sheet .top-actions button{font-size:10px;padding:7px;gap:4px}}
 @media(max-width:650px){.character-sheet .top-actions .dossier-ui-icon{width:14px;height:14px}}
 .dossier-visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+@media(max-width:899px){
+ .character-sheet{min-height:100vh;min-height:100svh}
+ .character-sheet .sheet-main{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right));padding-bottom:max(24px,env(safe-area-inset-bottom))}
+ .character-sheet .sheet-main>div,.character-sheet .sheet-main>section{min-width:0;max-width:100%}
+ .character-sheet input:not([type="checkbox"]):not([type="radio"]),.character-sheet select,.character-sheet textarea{font-size:1rem}
+ .character-sheet .sheet-main :is(button,summary){touch-action:manipulation}
+}

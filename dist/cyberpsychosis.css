@@ -31,13 +31,13 @@
 @keyframes cyber-low{0%,97.9%,99.5%,100%{opacity:0;transform:none}98%,99.4%{opacity:var(--cyber-alpha);transform:translateX(1px)}}
 @keyframes cyber-mid{0%,93.9%,98%,100%{opacity:0;transform:none}94%,97.9%{opacity:var(--cyber-alpha);transform:translateX(-2px)}}
 @keyframes cyber-high{0%,89.9%,99%,100%{opacity:0;transform:none}90%,98.9%{opacity:var(--cyber-alpha);transform:translateX(3px)}}
-@media(max-width:700px){
- .cyber-background,.cyber-strip,.cyber-frame-emergency{display:none}
+@media(max-width:899px){
+ .cyber-background,.cyber-strip,.cyber-frame-emergency,.cyber-portrait-layer{display:none}
  .cyber-panel .cyber-frame{animation:none;opacity:.18}
  [data-cyber-stage="1"] .cyber-panel .cyber-frame{display:none}
- .cyber-title{font-size:clamp(14px,4vw,22px)}
+ .cyber-title{font-size:clamp(1rem,4vw,1.375rem);white-space:normal;overflow-wrap:anywhere}
  .cyber-title-copy{animation:none;opacity:0}
- .character-sheet .cyber-preference{font-size:11px;margin-top:6px}
+ .character-sheet .cyber-preference{font-size:.8125rem;margin-top:6px}
 }
 /* Disable only this feature's decoration, never unrelated component animations. */
 [data-cyber-effects="reduced"] .cyber-background,[data-cyber-effects="reduced"] .cyber-strip,[data-cyber-effects="reduced"] .cyber-portrait-layer,[data-cyber-effects="reduced"] .cyber-frame-panel{display:none}

@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "source": "dist/assets/dossier/frames/hud_panel_section.svg",
+      "output": "dist/assets/dossier/frames/plain/hud_panel_section.svg",
+      "sourceSha256": "b73808fea0324e0c8ef2a2848353b47768a32f50397e7577eb423010052c7c41",
+      "sha256": "c42ab41da74dc2abe2475cee9bdda54e125e50b5498a0afe1e52d22e0e920a36",
+      "bytes": 1488,
+      "kind": "unfiltered-svg",
+      "sourceHashMode": "utf8-lf"
+    },
+    {
+      "source": "dist/assets/dossier/frames/hud_panel_profile.svg",
+      "output": "dist/assets/dossier/frames/plain/hud_panel_profile.svg",
+      "sourceSha256": "7db47bdcae899cdf535a883ffbe11adb2f85a9ace68f24a5253e236e983db1a5",
+      "sha256": "cccf9581d8461a5d0d70b33001422873f1ccc9f1f479d74fc33c0a5de8378fc0",
+      "bytes": 1544,
+      "kind": "unfiltered-svg",
+      "sourceHashMode": "utf8-lf"
+    },
+    {
+      "source": "dist/assets/dossier/frames/hud_panel_stat.svg",
+      "output": "dist/assets/dossier/frames/plain/hud_panel_stat.svg",
+      "sourceSha256": "41692846299af6f8a4c51ca15f4120fab0163c51a111a63d367618f98ee415c0",
+      "sha256": "83906eed08d6383f8ab123f9c8af5a4fcce4832798f2917c7674b25377a3d6aa",
+      "bytes": 1307,
+      "kind": "unfiltered-svg",
+      "sourceHashMode": "utf8-lf"
+    },
+    {
+      "source": "dist/assets/dossier/frames/hud_panel_item.svg",
+      "output": "dist/assets/dossier/frames/plain/hud_panel_item.svg",
+      "sourceSha256": "db7597493bca965a9f3992c93303b37f411989bd0486a75fcb38da74ecfebffa",
+      "sha256": "3156a2d6cb2000f893d205fdfe0a800a23188b1616d34fe021fbe5369953550c",
+      "bytes": 1033,
+      "kind": "unfiltered-svg",
+      "sourceHashMode": "utf8-lf"
+    },
+    {
+      "source": "dist/assets/dossier/frames/hud_panel_empty.svg",
+      "output": "dist/assets/dossier/frames/plain/hud_panel_empty.svg",
+      "sourceSha256": "a78a519e8e5448f74ac448b128d1f45fba2e401899488aabfa600da64196ee24",
+      "sha256": "f8b73e853c67fc2f35a6d14daecb7b3aba7a350881e63d3e440b00f6e0d4d203",
+      "bytes": 1270,
+      "kind": "unfiltered-svg",
+      "sourceHashMode": "utf8-lf"
+    },
+    {
+      "source": "dist/assets/dossier/frames/hud_panel_base.svg",
+      "output": "dist/assets/dossier/frames/plain/hud_panel_base.svg",
+      "sourceSha256": "69eb38aab7ee1684ff6ce3d054baf78a5e45d395f7b6c994c4e3ed6b1dbb6e53",
+      "sha256": "b05e402f4937fbf7d3e48705eb222811f696f261bd3602bd70d52a88420d7f15",
+      "bytes": 1212,
+      "kind": "unfiltered-svg",
+      "sourceHashMode": "utf8-lf"
+    },
+    {
+      "source": "dist/assets/dossier/frames/portrait_frame.svg",
+      "output": "dist/assets/dossier/frames/plain/portrait_frame.svg",
+      "sourceSha256": "64bab677edd64aa80ba7909d09ba1aa649a0e7a6ebb3d74a6149dcbbbc7c8f39",
+      "sha256": "f252469b0a585f48dbebba432c9dd91d76bb79779cd48508f288b70913bc7e3a",
+      "bytes": 1020,
+      "kind": "unfiltered-svg",
+      "sourceHashMode": "utf8-lf"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSuXd.woff2",
+      "output": "dist/assets/fonts/manrope/3c09135e88bb.woff2",
+      "sha256": "3c09135e88bbfcd848e99be137710afbb615a8d9a73c5c48e6cb0245a162af1d",
+      "bytes": 2588,
+      "kind": "font",
+      "license": "dist/assets/fonts/manrope/OFL.txt"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2",
+      "output": "dist/assets/fonts/manrope/447c49583b1b.woff2",
+      "sha256": "447c49583b1b735cc6f566151db1d24354cec41076c55dd98455cfbde9e806c1",
+      "bytes": 14352,
+      "kind": "font",
+      "license": "dist/assets/fonts/manrope/OFL.txt"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSuXd.woff2",
+      "output": "dist/assets/fonts/manrope/e507c109c317.woff2",
+      "sha256": "e507c109c31789b33994646b457ee288639324516357250607c9b1398186e069",
+      "bytes": 9268,
+      "kind": "font",
+      "license": "dist/assets/fonts/manrope/OFL.txt"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggixSuXd.woff2",
+      "output": "dist/assets/fonts/manrope/dbf64d973b39.woff2",
+      "sha256": "dbf64d973b3987844df30992c93f47d24ac8935ee8c9b1e320942aeb1b367703",
+      "bytes": 8388,
+      "kind": "font",
+      "license": "dist/assets/fonts/manrope/OFL.txt"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggmxSuXd.woff2",
+      "output": "dist/assets/fonts/manrope/2f7335119075.woff2",
+      "sha256": "2f7335119075b2079f1d882530bbc18728461612bf90743203d73a74a48f4d9b",
+      "bytes": 15160,
+      "kind": "font",
+      "license": "dist/assets/fonts/manrope/OFL.txt"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2",
+      "output": "dist/assets/fonts/manrope/8c2def024c1b.woff2",
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+      "bytes": 24532,
+      "kind": "font",
+      "license": "dist/assets/fonts/manrope/OFL.txt"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/robotocondensed/v31/ieVl2ZhZI2eCN5jzbjEETS9weq8-19-7DRs5.woff2",
+      "output": "dist/assets/fonts/robotocondensed/4bacbfd65e1f.woff2",
+      "sha256": "4bacbfd65e1f0e09dd2966ef8fcfb693979ca4cfbc446dbd32b5a065c119528a",
+      "bytes": 45804,
+      "kind": "font",
+      "license": "dist/assets/fonts/robotocondensed/OFL.txt"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/robotocondensed/v31/ieVl2ZhZI2eCN5jzbjEETS9weq8-19a7DRs5.woff2",
+      "output": "dist/assets/fonts/robotocondensed/952fba48c212.woff2",
+      "sha256": "952fba48c212d73793dddc1a4b0589dd8098a335b58babe50dd3e9e03c223c51",
+      "bytes": 28864,
+      "kind": "font",
+      "license": "dist/assets/fonts/robotocondensed/OFL.txt"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/robotocondensed/v31/ieVl2ZhZI2eCN5jzbjEETS9weq8-1967DRs5.woff2",
+      "output": "dist/assets/fonts/robotocondensed/417b8c81b16c.woff2",
+      "sha256": "417b8c81b16ce4afa972d13138b7d60ce71424802c5eccc94aadfd645fb20d19",
+      "bytes": 4628,
+      "kind": "font",
+      "license": "dist/assets/fonts/robotocondensed/OFL.txt"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/robotocondensed/v31/ieVl2ZhZI2eCN5jzbjEETS9weq8-19G7DRs5.woff2",
+      "output": "dist/assets/fonts/robotocondensed/dc1e84d37376.woff2",
+      "sha256": "dc1e84d37376e275e44cfca14c9f1f2ae18145966848d0f04f776c47fc66460a",
+      "bytes": 21940,
+      "kind": "font",
+      "license": "dist/assets/fonts/robotocondensed/OFL.txt"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/robotocondensed/v31/ieVl2ZhZI2eCN5jzbjEETS9weq8-1927DRs5.woff2",
+      "output": "dist/assets/fonts/robotocondensed/fc5715a6f3f5.woff2",
+      "sha256": "fc5715a6f3f5b1174aa370d6b0d1def999817fccad79e455de489775ca801e6e",
+      "bytes": 16156,
+      "kind": "font",
+      "license": "dist/assets/fonts/robotocondensed/OFL.txt"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/robotocondensed/v31/ieVl2ZhZI2eCN5jzbjEETS9weq8-19y7DRs5.woff2",
+      "output": "dist/assets/fonts/robotocondensed/4a44e6b11ccc.woff2",
+      "sha256": "4a44e6b11ccc88bc6a1cb2abb313d99dea08824417d05e0e171d06ef26ee381b",
+      "bytes": 33964,
+      "kind": "font",
+      "license": "dist/assets/fonts/robotocondensed/OFL.txt"
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/robotocondensed/v31/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7DQ.woff2",
+      "output": "dist/assets/fonts/robotocondensed/8d230115e58f.woff2",
+      "sha256": "8d230115e58faa2ed303bee567b91d1a792e0c958a0118998b53648b2ab7c057",
+      "bytes": 51412,
+      "kind": "font",
+      "license": "dist/assets/fonts/robotocondensed/OFL.txt"
+    }
+  ]
+}
